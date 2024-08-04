@@ -1,0 +1,1 @@
+https://cdn.de.hudsonreed.com/media/catalog/product/cache/1f8812de34949d65ebdaffa392c2de31/s/s/ssebbal1775_ls_1000_1.jpg
